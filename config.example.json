@@ -1,0 +1,41 @@
+{
+  "user_name": "群主",
+  "extra_rounds": 2,
+  "timeout": 150,
+  "agents": [
+    {
+      "id": "assistant-a",
+      "name": "助手A",
+      "color": "#3b82f6",
+      "style": "说话直、短句、偶尔毒舌",
+      "mention": [
+        "助手A",
+        "a"
+      ],
+      "cmd": [
+        "claude",
+        "-p",
+        "--output-format",
+        "text"
+      ]
+    },
+    {
+      "id": "assistant-b",
+      "name": "助手B",
+      "color": "#10b981",
+      "style": "佛系、话少、爱吐槽",
+      "mention": [
+        "助手B",
+        "b"
+      ],
+      "cmd": [
+        "opencode",
+        "run",
+        "--format",
+        "default",
+        "{prompt}"
+      ]
+    }
+  ],
+  "history_limit": 16
+}
